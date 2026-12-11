@@ -4,13 +4,13 @@
       "maintainer": "Murtaza Kolachi",
       "oem": "Xiaomi",
       "device": "apollo",
-      "filename": "Lunaris-AOSP-apollo-Community-3.12-VANILLA-2026071317.zip",
-      "download": "https://github.com/Mi-Apollo/lunaris_releases/releases/download/3.12/Lunaris-AOSP-apollo-Community-3.12-VANILLA-2026071317.zip",
-      "timestamp": 1783962367,
-      "md5": "7025c4203c5b22e12f21ae36ebb0bf0b",
-      "sha256": "215208c133015905e9b95211b824fc4fa13ecfb33f620b372c80a3a9e72b58e5",
-      "size": 1937107143,
-      "version": "3.12",
+      "filename": "Lunaris-AOSP-apollo-Community-3.14-VANILLA-2026121116.zip",
+      "download": "https://sourceforge.net/projects/murtaza-apollo/files/Apollo/Lunaris/Lunaris-AOSP-apollo-Community-3.14-VANILLA-2026121116.zip/download",
+      "timestamp": 1796988765,
+      "md5": "b00921f9a0eb894a7a8d4b3616e0efc9",
+      "sha256": "fc17d8754f24c71e305ab60328e4a7e32409ba89b17032b198bed9f00cc97b2d",
+      "size": 2252217662,
+      "version": "3.14",
       "buildtype": "Monthly",
       "forum": "https://t.me/murtazasapollocommunity",
       "gapps": "https://nikgapps.com/crdroid-official",
@@ -22,7 +22,9 @@
       "telegram": "https://t.me/MurtazaKolachi",
       "dt": "https://github.com/MurtazaKolachi/device_xiaomi_apollo",
       "common-dt": "",
-      "kernel": "https://github.com/MurtazaKolachi/kernel_xiaomi_apollo"
+      "kernel": "https://github.com/MurtazaKolachi/kernel_xiaomi_apollo",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36
     }
   ]
 }
